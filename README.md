@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola! Soy Albert 👋</h1>
+<h1 align="center">¡Hola! Soy Albert Vacas Martínez👋</h1>
 <h3 align="center">Ingeniero Informático</h3>
 
 <p align="center">
@@ -63,11 +63,10 @@ Modelo de Machine Learning para predecir la nota final de estudiantes a partir d
 
 ### 📊 Estadísticas de GitHub
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=albertvacas&show_icons=true&theme=default&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=albertvacas&layout=compact&theme=default" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=albertvacas&color=blue" alt="visitor badge" />
+<p align="center"> 
+  <img height="165em" src="https://github-readme-stats-eight-lemon.vercel.app/api?username=albertvacas&show_icons=true&theme=default&count_private=true" /> 
+  <img height="165em" src="https://github-readme-stats-eight-lemon.vercel.app/api/top-langs/?username=albertvacas&layout=compact&theme=default" /> 
+</p> 
+<p align="center"> 
+  <img src="https://komarev.com/ghpvc/?username=albertvacas&color=blue" alt="visitor badge" /> 
 </p>
