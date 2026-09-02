@@ -17,8 +17,7 @@
 
 - 🎓 Graduado en **Ingeniería Informática** (Mención en Ingeniería del Software) por la **UAB** (Universitat Autònoma de Barcelona)
 - 💼 Prácticas como **Data Engineer** en NTT Data (grupo Data Applications): transformación de datos con dbt, reporting BI y automatización de procesos con IA (Node-RED)
-- 🔭 Actualmente en búsqueda de nuevas oportunidades como desarrollador / ingeniero de software
-- 🌱 Interesado en machine learning, sistemas backend y arquitecturas basadas en IA
+- 🔭 Actualmente en búsqueda de nuevas oportunidades 
 - 📫 Puedes contactarme por [LinkedIn](https://www.linkedin.com/in/albert-vacas-martinez) o revisar mis proyectos más abajo
 
 ---
